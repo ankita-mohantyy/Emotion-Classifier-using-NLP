@@ -1,0 +1,14 @@
+{
+    "validation_accuracy": 0.862,
+    "validation_macro_f1": 0.8142050691745909,
+    "test_accuracy": 0.8485,
+    "test_macro_f1": 0.7663285576650497,
+    "classes": [
+        "sadness",
+        "joy",
+        "love",
+        "anger",
+        "fear",
+        "surprise"
+    ]
+}

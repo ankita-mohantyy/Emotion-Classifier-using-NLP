@@ -1,0 +1,9 @@
+{
+    "test_accuracy": 0.871859296482412,
+    "macro_f1": 0.8186516272376968,
+    "train_samples": 15917,
+    "validation_samples": 1990,
+    "test_samples": 1990,
+    "conflicting_texts_removed": 51,
+    "unique_texts_after_cleaning": 19897
+}
